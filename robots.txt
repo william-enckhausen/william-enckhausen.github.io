@@ -47,4 +47,4 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://enckhausen.com/sitemap.xml
+Sitemap: https://william.enckhausen.github.io/sitemap.xml
