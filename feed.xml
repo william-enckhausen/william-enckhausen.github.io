@@ -3,7 +3,7 @@
     <title>William Enckhausen - Yoga Psychology And Contemplations</title>
     <link href="https://enckhausen.com/feed.xml" rel="self" />
     <link href="https://enckhausen.com" />
-    <updated>2026-12-10T09:24:43-06:00</updated>
+    <updated>2026-12-10T09:32:23-06:00</updated>
     <author>
         <name>William Enckhausen</name>
     </author>
@@ -1230,7 +1230,7 @@
             </summary>
         <content type="html">
             <![CDATA[
-                <p>Contact:</p>
+                <p><strong>Contact:</strong></p>
 <form action="https://web3forms.com" method="POST"><input type="hidden" name="access_key" value="bbe9e8da-c74c-4d20-9c58-d82fc02b0fc5"> <input type="checkbox" name="botcheck" style="display: none;">
 <p><label style="display: block; margin-bottom: 4px;" for="name">Your Name</label> <input type="text" placeholder="Your Name" required="" style="width: 100%; padding: 10px;"></p>
 <p><label style="display: block; margin-bottom: 4px;" for="email">Your Email</label> <input type="email" id="email" name="email" placeholder="Your Email" required="" style="width: 100%; padding: 10px;"></p>
